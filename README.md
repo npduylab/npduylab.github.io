@@ -1,8 +1,10 @@
-# npduylab.github.io — Cổng Điều Hướng Mã Nguồn Mở NPDuyLab
+# npduylab.github.io — NPDuyLab Open-Source & Clinical Informatics Portal (EN / VI)
 
-Trang GitHub Pages chính thức của **CN. Nguyễn Phúc Duy** ([npduylab.com](https://npduylab.com/)).
+**EN:** Official GitHub Pages portal of **Phuc Duy Nguyen, B.Sc.** (`CN. Nguyễn Phúc Duy` – CTUMP), linking to 13+ Clinical & Biostatistics Calculators, VN-Lab-QC Suite, R-universe packages, and the 5-language CTUMP Pathology Portal.
 
-- **Website Trung tâm:** https://npduylab.com/
-- **13+ Công cụ Tính Xét nghiệm Y học:** https://npduylab.com/cong-cu-tinh
-- **Phần mềm Nội kiểm Xét nghiệm VN-Lab-QC:** https://npduylab.com/qc/
-- **Cổng Học thuật Giải phẫu bệnh 5 Ngôn ngữ:** https://npduylab.com/pathology
+**VI:** Cổng điều hướng GitHub Pages chính thức của **CN. Nguyễn Phúc Duy** (ĐHYD Cần Thơ), kết nối hệ thống 13+ Công cụ tính Xét nghiệm Y học, Phần mềm Nội kiểm VN-Lab-QC, gói R `leveyjennings` và Cổng Học thuật Giải phẫu bệnh 5 ngôn ngữ.
+
+- 🌐 **Website:** https://npduylab.com/
+- 🧮 **Calculators / Công cụ tính:** https://npduylab.com/cong-cu-tinh
+- 📊 **VN-Lab-QC Suite:** https://npduylab.com/qc/
+- 🔬 **Pathology Portal (5 Languages):** https://npduylab.com/pathology
