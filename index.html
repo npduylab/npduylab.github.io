@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CN. Nguyễn Phúc Duy | NPDuyLab – Xét Nghiệm Y Học, Giải Phẫu Bệnh & Phần Mềm Y Sinh</title>
-  <meta name="description" content="Cổng mã nguồn mở và công cụ số của CN. Nguyễn Phúc Duy (ĐHYD Cần Thơ) — 13+ Công cụ tính Xét nghiệm Y học, Phần mềm Nội kiểm Levey-Jennings & Westgard (VN-Lab-QC), Giải phẫu bệnh & Thống kê Y sinh." />
+  <title>CN. Nguyễn Phúc Duy (Phuc Duy Nguyen, B.Sc.) | NPDuyLab – Medical Laboratory &amp; Biomedical Informatics</title>
+  <meta name="description" content="Open-source biomedical software &amp; clinical calculators by Phuc Duy Nguyen, B.Sc. (CN. Nguyễn Phúc Duy – CTUMP): VN-Lab-QC, R package leveyjennings, Histopathology &amp; Biostatistics." />
   <link rel="canonical" href="https://npduylab.com/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -29,13 +29,47 @@
       color: var(--text);
       line-height: 1.65;
     }
+    body[data-lang="en"] .vi-only { display: none !important; }
+    body[data-lang="vi"] .en-only { display: none !important; }
+    body[data-lang="bi"] .en-only, body[data-lang="bi"] .vi-only { display: block; }
+    body[data-lang="bi"] .en-only + .vi-only {
+      margin-top: 6px;
+      padding-top: 6px;
+      border-top: 1px dashed rgba(148, 163, 184, 0.35);
+    }
+    .hero .en-only + .vi-only { border-top-color: rgba(255, 255, 255, 0.22); }
+    .topbar {
+      background: #06182c;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 8px;
+    }
+    .lang-btn {
+      background: rgba(255, 255, 255, 0.1);
+      color: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .lang-btn.active, .lang-btn:hover {
+      background: var(--teal-light);
+      color: #042f2e;
+      border-color: var(--teal-light);
+    }
     .hero {
       background: linear-gradient(135deg, var(--navy) 0%, var(--blue-mid) 60%, var(--teal) 100%);
       color: #fff;
-      padding: 56px 20px 48px;
+      padding: 48px 20px 44px;
       text-align: center;
     }
-    .hero-inner { max-width: 880px; margin: 0 auto; }
+    .hero-inner { max-width: 900px; margin: 0 auto; }
     .badge {
       display: inline-block;
       background: rgba(255, 255, 255, 0.14);
@@ -47,11 +81,11 @@
       letter-spacing: 0.03em;
       margin-bottom: 16px;
     }
-    h1 { font-size: clamp(1.85rem, 4vw, 2.6rem); font-weight: 800; margin-bottom: 10px; }
+    h1 { font-size: clamp(1.75rem, 3.8vw, 2.5rem); font-weight: 800; margin-bottom: 12px; }
     .subtitle {
-      font-size: 1.05rem;
-      color: rgba(255, 255, 255, 0.9);
-      max-width: 720px;
+      font-size: 1rem;
+      color: rgba(255, 255, 255, 0.92);
+      max-width: 780px;
       margin: 0 auto 26px;
     }
     .cta-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
@@ -59,10 +93,10 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 12px 22px;
+      padding: 12px 20px;
       border-radius: 10px;
       font-weight: 700;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       text-decoration: none;
       transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
@@ -77,9 +111,9 @@
       color: #fff;
       border: 1px solid rgba(255, 255, 255, 0.35);
     }
-    .container { max-width: 960px; margin: 0 auto; padding: 40px 20px 56px; }
+    .container { max-width: 980px; margin: 0 auto; padding: 38px 20px 56px; }
     h2 {
-      font-size: 1.35rem;
+      font-size: 1.3rem;
       color: var(--navy);
       margin-bottom: 18px;
       padding-bottom: 8px;
@@ -87,7 +121,7 @@
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
       gap: 18px;
       margin-bottom: 38px;
     }
@@ -101,10 +135,10 @@
       justify-content: space-between;
       box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
     }
-    .card h3 { font-size: 1.05rem; color: var(--blue); margin-bottom: 8px; }
-    .card p { font-size: 0.92rem; color: var(--muted); margin-bottom: 14px; }
+    .card h3 { font-size: 1.02rem; color: var(--blue); margin-bottom: 8px; }
+    .card .desc { font-size: 0.9rem; color: var(--muted); margin-bottom: 14px; }
     .card a {
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 700;
       color: var(--teal);
       text-decoration: none;
@@ -112,7 +146,7 @@
     .card a:hover { text-decoration: underline; }
     .mono {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       background: #f1f5f9;
       padding: 2px 6px;
       border-radius: 5px;
@@ -123,101 +157,135 @@
       padding: 28px 20px;
       border-top: 1px solid var(--border);
       color: var(--muted);
-      font-size: 0.9rem;
+      font-size: 0.88rem;
     }
     footer a { color: var(--blue); text-decoration: none; font-weight: 600; }
   </style>
 </head>
-<body>
+<body data-lang="bi">
+  <nav class="topbar" aria-label="Language Switcher">
+    <button class="lang-btn active" onclick="setLang('bi', this)">EN + VI (Song ngữ)</button>
+    <button class="lang-btn" onclick="setLang('en', this)">English</button>
+    <button class="lang-btn" onclick="setLang('vi', this)">Tiếng Việt</button>
+  </nav>
+
   <header class="hero">
     <div class="hero-inner">
       <div class="badge">NPDUY LAB – Turn on your Life Science</div>
-      <h1>CN. Nguyễn Phúc Duy</h1>
-      <p class="subtitle">
-        Cử nhân Xét nghiệm Y học – Bộ môn Mô phôi - Giải phẫu bệnh - Pháp Y, Trường Đại học Y Dược Cần Thơ (CTUMP) • Nhà sáng lập <strong>NPDuyLab</strong> &amp; <strong>Phòng Xét nghiệm Y khoa Cần Thơ (YCT Diagnostic)</strong>
-      </p>
+      <h1>CN. Nguyễn Phúc Duy (Phuc Duy Nguyen, B.Sc.)</h1>
+      <div class="subtitle">
+        <p class="en-only">Medical Laboratory Scientist &amp; Biomedical Software Developer — Department of Histology, Embryology, Pathology &amp; Forensic Medicine, Can Tho University of Medicine and Pharmacy (CTUMP) • Founder @ <strong>NPDuyLab</strong> &amp; <strong>YCT Diagnostic</strong></p>
+        <p class="vi-only">Cử nhân Xét nghiệm Y học – Bộ môn Mô phôi - Giải phẫu bệnh - Pháp Y, Trường Đại học Y Dược Cần Thơ (CTUMP) • Nhà sáng lập <strong>NPDuyLab</strong> &amp; <strong>Phòng Xét nghiệm Y khoa Cần Thơ (YCT Diagnostic)</strong></p>
+      </div>
       <div class="cta-row">
-        <a class="btn btn-primary" href="https://npduylab.com/">Truy cập Website Chính (npduylab.com) ➜</a>
-        <a class="btn btn-outline" href="https://npduylab.com/cong-cu-tinh">13+ Công cụ Tính Xét nghiệm</a>
-        <a class="btn btn-outline" href="https://npduylab.com/qc/">Phần mềm Nội kiểm IQC (VN-Lab-QC)</a>
+        <a class="btn btn-primary" href="https://npduylab.com/">Official Website / Trang chủ npduylab.com ➜</a>
+        <a class="btn btn-outline" href="https://npduylab.com/cong-cu-tinh">13+ Clinical Calculators / Công cụ tính</a>
+        <a class="btn btn-outline" href="https://npduylab.com/qc/">VN-Lab-QC Suite (ISO 15189)</a>
       </div>
     </div>
   </header>
 
   <main class="container">
-    <h2>Hệ Sinh Thái Y Khoa &amp; Công Cụ Trực Tuyến Chủ Lực</h2>
+    <h2>Live Clinical &amp; Academic Platforms | Hệ Sinh Thái Y Khoa Trực Tuyến</h2>
     <div class="grid">
       <article class="card">
         <div>
-          <h3>13+ Máy Tính Xét Nghiệm &amp; Cỡ Mẫu NCKH</h3>
-          <p>Tính nhanh <span class="mono">eGFR CKD-EPI</span>, <span class="mono">Mentzer</span>, <span class="mono">FIB-4</span>, <span class="mono">HOMA-IR</span>, <span class="mono">LDL-C</span>, <span class="mono">Osmolality</span>, Cỡ mẫu nghiên cứu &amp; Bảng chẩn đoán 2×2.</p>
+          <h3>13+ Clinical &amp; Biostatistics Calculators<br/><small>13+ Máy Tính Xét Nghiệm &amp; Cỡ Mẫu</small></h3>
+          <div class="desc">
+            <p class="en-only">Dual-unit clinical calculators (<span class="mono">eGFR CKD-EPI</span>, <span class="mono">Mentzer</span>, <span class="mono">FIB-4</span>, <span class="mono">HOMA-IR</span>, <span class="mono">LDL-C</span>, <span class="mono">Osmolality</span>) plus Biomedical Sample Size &amp; 2×2 Diagnostic Table.</p>
+            <p class="vi-only">Tính nhanh chỉ số lâm sàng song song 2 hệ đơn vị cùng bộ tính Cỡ mẫu nghiên cứu khoa học &amp; Bảng chẩn đoán 2×2.</p>
+          </div>
         </div>
-        <a href="https://npduylab.com/cong-cu-tinh">Mở trung tâm công cụ ➜</a>
+        <a href="https://npduylab.com/cong-cu-tinh">Open Calculators / Mở công cụ ➜</a>
       </article>
 
       <article class="card">
         <div>
-          <h3>VN-Lab-QC &amp; Biểu Đồ Levey-Jennings</h3>
-          <p>Hệ thống nội kiểm phòng xét nghiệm đa nền tảng (Web PWA, Excel không Macro, R, Python) chuẩn ISO 15189, Westgard Multi-Rule &amp; Six Sigma.</p>
+          <h3>VN-Lab-QC &amp; Levey-Jennings Builder<br/><small>Phần Mềm Nội Kiểm Phòng Xét Nghiệm</small></h3>
+          <div class="desc">
+            <p class="en-only">Cross-platform Internal Quality Control (Web PWA, Macro-free Excel, R, Python) with Westgard Multi-Rule, Six Sigma &amp; ISO 15189 CAPA logbook.</p>
+            <p class="vi-only">Vẽ biểu đồ Levey-Jennings nồng độ thực, bắt lỗi đa quy tắc Westgard, Six Sigma &amp; sổ nhật ký ISO 15189 xuất A4/Word/Excel.</p>
+          </div>
         </div>
-        <a href="https://npduylab.com/qc/vebieudo/">Vẽ biểu đồ Levey-Jennings ngay ➜</a>
+        <a href="https://npduylab.com/qc/vebieudo/">Launch IQC App / Vẽ biểu đồ ngay ➜</a>
       </article>
 
       <article class="card">
         <div>
-          <h3>Cổng Học Thuật Giải Phẫu Bệnh (5 Ngôn Ngữ)</h3>
-          <p>Giới thiệu Bộ môn Mô phôi – Giải phẫu bệnh – Pháp Y (CTUMP), kỹ thuật mô bệnh học, bệnh học phân tử &amp; hợp tác đào tạo quốc tế.</p>
+          <h3>CTUMP International Pathology Portal<br/><small>Cổng Học Thuật Giải Phẫu Bệnh (5 Ngôn Ngữ)</small></h3>
+          <div class="desc">
+            <p class="en-only">Multilingual academic hub (<span class="mono">VI / EN / ZH-CN / ZH-TW / JA</span>) for Histopathology, Molecular Pathology, Digital Pathology &amp; visiting fellowships.</p>
+            <p class="vi-only">Giới thiệu Bộ môn Mô phôi – Giải phẫu bệnh – Pháp Y (CTUMP), 3 mũi nhọn kỹ thuật &amp; hợp tác đào tạo quốc tế.</p>
+          </div>
         </div>
-        <a href="https://npduylab.com/pathology">Khám phá cổng học thuật ➜</a>
+        <a href="https://npduylab.com/pathology">Explore Portal / Khám phá cổng học thuật ➜</a>
       </article>
 
       <article class="card">
         <div>
-          <h3>Series Tế Bào Học Cổ Tử Cung (Bethesda)</h3>
-          <p>Trọn bộ 25 chuyên đề Pap Smear kèm công cụ đánh giá tiêu bản Bethesda Adequacy &amp; Máy tính QC tỷ lệ <span class="mono">ASC/SIL</span>.</p>
+          <h3>Bethesda Cervical Cytology Hub<br/><small>Chuyên Trang Tế Bào Học Cổ Tử Cung</small></h3>
+          <div class="desc">
+            <p class="en-only">25-part Pap Smear curriculum based on The Bethesda System with Specimen Adequacy Advisor &amp; <span class="mono">ASC/SIL</span> QC ratio calculator.</p>
+            <p class="vi-only">Trọn bộ 25 chuyên đề Pap Smear kèm công cụ đánh giá tiêu bản Bethesda &amp; máy tính QC tỷ lệ <span class="mono">ASC/SIL</span>.</p>
+          </div>
         </div>
-        <a href="https://npduylab.com/te-bao-hoc-co-tu-cung">Xem toàn bộ học liệu ➜</a>
+        <a href="https://npduylab.com/te-bao-hoc-co-tu-cung">View Curriculum / Xem học liệu ➜</a>
       </article>
 
       <article class="card">
         <div>
-          <h3>Gói Ngôn Ngữ R: leveyjennings</h3>
-          <p>Thư viện R chính thức phân phối qua <span class="mono">npduylab.r-universe.dev</span> phục vụ vẽ biểu đồ nội kiểm và kiểm định Westgard/Grubbs.</p>
+          <h3>R Package: leveyjennings<br/><small>Thư Viện Ngôn Ngữ R Trên R-universe</small></h3>
+          <div class="desc">
+            <p class="en-only">CRAN-checked R package on <span class="mono">npduylab.r-universe.dev</span> for Levey-Jennings charts (<span class="mono">base R</span> &amp; <span class="mono">ggplot2</span>), Westgard rules &amp; Grubbs' test.</p>
+            <p class="vi-only">Gói R chính thức phục vụ vẽ biểu đồ kiểm soát chất lượng, đánh giá Westgard và kiểm định ngoại lai Grubbs.</p>
+          </div>
         </div>
-        <a href="https://npduylab.r-universe.dev">Xem trên R-universe ➜</a>
+        <a href="https://npduylab.r-universe.dev">View R-universe / Mở R-universe ➜</a>
       </article>
 
       <article class="card">
         <div>
-          <h3>Dịch Vụ Xét Nghiệm &amp; Tư Vấn Thống Kê NCKH</h3>
-          <p>Đặt lịch lấy mẫu xét nghiệm tận nơi tại TP. Cần Thơ &amp; tư vấn thiết kế nghiên cứu, xử lý số liệu Y sinh (<span class="mono">SPSS / R</span>).</p>
+          <h3>Clinical Lab &amp; Biostatistics Consulting<br/><small>Xét Nghiệm Cần Thơ &amp; Tư Vấn NCKH</small></h3>
+          <div class="desc">
+            <p class="en-only">Home blood collection in Can Tho City (YCT Diagnostic) &amp; biomedical research design / statistical analysis (<span class="mono">SPSS / R</span>).</p>
+            <p class="vi-only">Đặt lịch lấy mẫu xét nghiệm tận nơi tại TP. Cần Thơ &amp; tư vấn tính cỡ mẫu, xử lý thống kê Y sinh.</p>
+          </div>
         </div>
-        <a href="https://npduylab.com/dich-vu-xet-nghiem-tai-nha-can-tho">Xem dịch vụ tại Cần Thơ ➜</a>
+        <a href="https://npduylab.com/lien-he">Contact &amp; Services / Liên hệ ngay ➜</a>
       </article>
     </div>
 
-    <h2>Kênh Học Thuật &amp; Mã Nguồn Chính Thức</h2>
+    <h2>Academic &amp; Open-Source Profiles | Kênh Học Thuật &amp; Mã Nguồn</h2>
     <div class="grid">
       <article class="card">
         <div>
-          <h3>GitHub Open-Source</h3>
-          <p>Kho lưu trữ các dự án mã nguồn mở Y sinh, gói R <span class="mono">leveyjennings</span>, <span class="mono">vn-lab-qc</span> và bộ kỹ năng AI Agent.</p>
+          <h3>GitHub (@npduylab)</h3>
+          <div class="desc">
+            <p class="en-only">Open-source repositories: <span class="mono">vn-lab-qc</span>, <span class="mono">leveyjennings</span>, <span class="mono">skills-public</span> &amp; desktop tools.</p>
+            <p class="vi-only">Kho lưu trữ mã nguồn mở Y sinh, gói R thống kê và công cụ tự động hóa AI Agent.</p>
+          </div>
         </div>
         <a href="https://github.com/npduylab">github.com/npduylab ➜</a>
       </article>
 
       <article class="card">
         <div>
-          <h3>ResearchGate Profile</h3>
-          <p>Danh mục công bố khoa học, bài báo ung thư học – giải phẫu bệnh và dữ liệu học thuật quốc tế của CN. Nguyễn Phúc Duy.</p>
+          <h3>ResearchGate</h3>
+          <div class="desc">
+            <p class="en-only">Peer-reviewed publications in oncology, pathology, and laboratory medicine by Phuc Duy Nguyen.</p>
+            <p class="vi-only">Danh mục bài báo khoa học chuyên ngành ung thư học – giải phẫu bệnh và dữ liệu nghiên cứu quốc tế.</p>
+          </div>
         </div>
         <a href="https://www.researchgate.net/profile/Duy-Nguyen-Phuc">researchgate.net/profile/Duy-Nguyen-Phuc ➜</a>
       </article>
 
       <article class="card">
         <div>
-          <h3>YouTube @npduylab</h3>
-          <p>Video hướng dẫn thực hành kỹ thuật Giải phẫu bệnh, biện luận chỉ số xét nghiệm và kiểm soát chất lượng phòng Lab.</p>
+          <h3>YouTube (@npduylab)</h3>
+          <div class="desc">
+            <p class="en-only">Educational videos on histopathology techniques, clinical test interpretation, and laboratory QC.</p>
+            <p class="vi-only">Video hướng dẫn thực hành kỹ thuật Giải phẫu bệnh, biện luận xét nghiệm &amp; nội kiểm phòng Lab.</p>
+          </div>
         </div>
         <a href="https://www.youtube.com/@npduylab">youtube.com/@npduylab ➜</a>
       </article>
@@ -225,7 +293,15 @@
   </main>
 
   <footer>
-    <p>© 2026 <strong>CN. Nguyễn Phúc Duy</strong> • <a href="https://npduylab.com/">npduylab.com</a> • Email: <a href="mailto:npduylab@gmail.com">npduylab@gmail.com</a> • <a href="https://npduylab.com/lien-he">Liên hệ hợp tác</a></p>
+    <p>© 2026 <strong>CN. Nguyễn Phúc Duy (Phuc Duy Nguyen, B.Sc.)</strong> • <a href="https://npduylab.com/">npduylab.com</a> • Email: <a href="mailto:npduylab@gmail.com">npduylab@gmail.com</a> • <a href="https://npduylab.com/pathology?lang=en">Academic Profile (EN)</a></p>
   </footer>
+
+  <script>
+    function setLang(lang, btn) {
+      document.body.setAttribute('data-lang', lang);
+      document.querySelectorAll('.lang-btn').forEach(function(b) { b.classList.remove('active'); });
+      if (btn) btn.classList.add('active');
+    }
+  </script>
 </body>
 </html>
